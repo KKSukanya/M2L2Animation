@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+/* Define the animation */
+@keyframes colorChange {
+  0%   {background-color: purple;}
+  33%  {background-color: pink;}
+  66%  {background-color: orange;}
+  100% {background-color: teal;}
+}
+
+/* Apply animation to the element */
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: purple;
+  animation-name: colorChange;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  text-align: center;
+  line-height: 150px;
+  color: white;
+  font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+Hello
+</div>
+
+</body>
+</html>
